@@ -27,3 +27,4 @@ Na co dzień zarządzam międzynarodową flotą i procesami w transporcie drogow
 * LinkedIn: [linkedin.com/in/tamara-dziemidowicz-13059151](https://www.linkedin.com/in/tamara-dziemidowicz-13059151)
 * Vivino: [vivino.com/users/tamara.dz](https://www.vivino.com/users/tamara.dz)
 * Facebook: [facebook.com/dziemidowicz.tamara](https://www.facebook.com/dziemidowicz.tamara)
+* Spotify: [Moje playlisty](https://open.spotify.com/user/312fp7ioigazyq6ayup2w3ng4sum)
