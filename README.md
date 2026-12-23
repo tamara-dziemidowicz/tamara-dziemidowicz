@@ -19,7 +19,7 @@ Na co dzień zarządzam międzynarodową flotą i procesami w transporcie drogow
 
 * [swieta-2026](https://tamara-dziemidowicz.github.io/swieta-2026/) — interaktywna kartka świąteczna (TSL / AI)
 * [sumi-e-2026](https://tamara-dziemidowicz.github.io/sumi-e-2026/) — interaktywna kartka sumi-e na Rok Kozy 2027 (PL / EN / RU)
-
+* [wino-2027](https://tamara-dziemidowicz.github.io/wino-2027/) — interaktywna kartka świąteczna dla miłośników wina
 ---
 
 ### Kontakt
